@@ -17,7 +17,7 @@ Identify Obsidian vault boundaries from existing `.obsidian` directories or supp
 
 ## Content conventions
 
-Write generated content, including reference maps and agent directions, in Polish unless the user explicitly requests another language. Preserve existing proper names, filenames, paths, property keys, tags, and quoted source text unless asked to translate or rename them. Keep the filenames `REFERENCE.md` and `AGENTS.md`.
+Write generated content, including reference maps and agent directions, in Polish unless the user explicitly requests another language. Statblocks are an exception: always write their content in English, including any statblock mechanics placed outside the code fence. Include this exception in generated agent directions. Preserve existing proper names, filenames, paths, property keys, tags, and quoted source text unless asked to translate or rename them. Keep the filenames `REFERENCE.md` and `AGENTS.md`.
 
 Use Obsidian Flavored Markdown for all generated Markdown. Use the companion `obsidian-markdown` skill and its relevant local references when drafting notes. It is a standalone skill in this repository at `skills/obsidian-markdown/`; when installed, locate it through the available skills or installed skill directories. If it is unavailable, tell the user this companion skill needs to be installed before continuing Markdown generation. Routine setup and content creation use the installed skill without fetching the upstream source.
 

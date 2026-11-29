@@ -1,6 +1,7 @@
 ## Zasady tworzenia treści D&D
 
 - Twórz treści po polsku, chyba że użytkownik wyraźnie poprosi o inny język. Zachowuj istniejące nazwy własne, nazwy plików, ścieżki, klucze właściwości, tagi i cytaty, chyba że użytkownik zleci ich tłumaczenie lub zmianę.
+- Wyjątek: statblocki zawsze twórz po angielsku, włącznie z opisami cech, akcji, czarowania oraz mechaniką umieszczoną poza blokiem kodu. Pozostała treść notatki podlega zwykłym zasadom językowym.
 - Wszystkie tworzone i edytowane pliki Markdown zapisuj w składni Obsidian Flavored Markdown. Przed pracą z Markdown użyj zainstalowanego skilla `obsidian-markdown`; sięgaj do jego lokalnych materiałów referencyjnych, gdy potrzebujesz szczegółów danej funkcji. Jeśli skill jest niedostępny, zgłoś potrzebę jego instalacji. Korzystaj z lokalnej instalacji bez pobierania źródła z internetu przy każdym zadaniu.
 - Notatki w tym samym sejfie łącz wikilinkami ze ścieżką od katalogu głównego sejfu, np. `[[Światy/Aster/REFERENCE|Mapa świata Aster]]`. Każdy świat i kampania ma własny `REFERENCE.md`, więc link musi jednoznacznie wskazywać plik. Alias wyświetlany po `|` nie zmienia celu linku.
 - W tabelach zapisuj separator aliasu jako `\|`, np. `[[Światy/Aster/REFERENCE\|Mapa świata Aster]]`. Osadzanie treści ma składnię `![[ścieżka/do/notatki]]`, a wyróżnione bloki — `> [!note]`. Stosuj te elementy, gdy pomagają przedstawić treść; zachowuj istniejący schemat właściwości YAML.
