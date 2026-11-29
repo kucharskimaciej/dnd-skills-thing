@@ -1,24 +1,24 @@
-# {{WORLD_NAME}} reference map
+# {{WORLD_NAME}} — mapa materiałów
 
-- Main map: {{MAIN_REFERENCE_LINK}}
-- World scope: {{WORLD_SCOPE_OR_IDENTIFYING_DESCRIPTION}}
+- Mapa główna: {{MAIN_REFERENCE_LINK}}
+- Zakres świata: {{WORLD_SCOPE_OR_IDENTIFYING_DESCRIPTION}}
 
-Paths are relative to this file unless explicitly absolute or remote. Read the main map for shared resources. For campaign work, select a campaign below and read its map as well; ask if the selection is ambiguous.
+Ścieżki w wikilinkach są liczone od katalogu głównego sejfu Obsidian. Pozostałe ścieżki względne są liczone od tego pliku. Przeczytaj mapę główną, aby poznać zasoby wspólne. Przy pracy nad kampanią wybierz ją ze spisu i przeczytaj także jej mapę; w razie niejednoznaczności zapytaj.
 
-## World resources
+## Zasoby świata
 
-| Resource | Location | Purpose and when to consult | Relationship to shared resources |
+| Zasób | Lokalizacja | Przeznaczenie i kiedy korzystać | Relacja do zasobów wspólnych |
 | --- | --- | --- | --- |
-| Item database | {{WORLD_ITEM_LINK_OR_UNCONFIGURED}} | {{ITEM_PURPOSE_AND_TRIGGER}} | {{CONFIRMED_RELATIONSHIP_OR_UNCONFIGURED}} |
-| Custom rules | {{WORLD_RULES_LINK_OR_UNCONFIGURED}} | {{RULES_PURPOSE_AND_TRIGGER}} | {{CONFIRMED_RELATIONSHIP_OR_UNCONFIGURED}} |
+| Baza przedmiotów | {{WORLD_ITEM_LINK_OR_UNCONFIGURED}} | {{ITEM_PURPOSE_AND_TRIGGER}} | {{CONFIRMED_RELATIONSHIP_OR_UNCONFIGURED}} |
+| Zasady autorskie | {{WORLD_RULES_LINK_OR_UNCONFIGURED}} | {{RULES_PURPOSE_AND_TRIGGER}} | {{CONFIRMED_RELATIONSHIP_OR_UNCONFIGURED}} |
 | {{OTHER_RESOURCE_CATEGORY}} | {{RESOURCE_LINK}} | {{PURPOSE_AND_TRIGGER}} | {{CONFIRMED_RELATIONSHIP_OR_NOT_APPLICABLE}} |
 
-Relationships specify whether a resource supplements or replaces an inherited source and which parts are affected. `Unconfigured` establishes no precedence; ask about conflicting sources when the answer matters to the task.
+Relacja określa, czy zasób uzupełnia, czy zastępuje źródło wspólne oraz jakiego zakresu dotyczy zmiana. „Nie skonfigurowano” nie ustala pierwszeństwa; zapytaj o sprzeczne źródła, gdy wpływają na wykonywane zadanie.
 
-## Campaigns
+## Kampanie
 
 - {{CAMPAIGN_REFERENCE_LINK}} — {{CAMPAIGN_SCOPE_OR_IDENTIFYING_DESCRIPTION}}
 
-## Open navigation questions
+## Otwarte kwestie nawigacji
 
 {{OPTIONAL_UNCONFIGURED_RESOURCES_OR_ACCESS_LIMITATIONS}}

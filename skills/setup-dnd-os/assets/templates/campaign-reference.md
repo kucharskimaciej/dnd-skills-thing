@@ -1,25 +1,25 @@
-# {{CAMPAIGN_NAME}} reference map
+# {{CAMPAIGN_NAME}} — mapa materiałów
 
-- Main map: {{MAIN_REFERENCE_LINK}}
-- Primary world map: {{WORLD_REFERENCE_LINK}}
-- Campaign scope: {{CAMPAIGN_SCOPE_OR_IDENTIFYING_DESCRIPTION}}
+- Mapa główna: {{MAIN_REFERENCE_LINK}}
+- Mapa głównego świata kampanii: {{WORLD_REFERENCE_LINK}}
+- Zakres kampanii: {{CAMPAIGN_SCOPE_OR_IDENTIFYING_DESCRIPTION}}
 
-Paths are relative to this file unless explicitly absolute or remote. Read the main and primary world maps for inherited resources. Confirm this is the intended campaign before making campaign-specific changes; ask if ambiguous.
+Ścieżki w wikilinkach są liczone od katalogu głównego sejfu Obsidian. Pozostałe ścieżki względne są liczone od tego pliku. Przeczytaj mapę główną i mapę głównego świata kampanii, aby poznać zasoby dziedziczone. Przed zmianami dotyczącymi tej kampanii upewnij się, że to ją wskazuje prośba użytkownika; w razie niejednoznaczności zapytaj.
 
-## Campaign resources
+## Zasoby kampanii
 
-| Resource | Location | Purpose and when to consult | Relationship to inherited resources |
+| Zasób | Lokalizacja | Przeznaczenie i kiedy korzystać | Relacja do zasobów dziedziczonych |
 | --- | --- | --- | --- |
-| Item database | {{CAMPAIGN_ITEM_LINK_OR_UNCONFIGURED}} | {{ITEM_PURPOSE_AND_TRIGGER}} | {{CONFIRMED_RELATIONSHIP_OR_UNCONFIGURED}} |
-| Custom rules | {{CAMPAIGN_RULES_LINK_OR_UNCONFIGURED}} | {{RULES_PURPOSE_AND_TRIGGER}} | {{CONFIRMED_RELATIONSHIP_OR_UNCONFIGURED}} |
+| Baza przedmiotów | {{CAMPAIGN_ITEM_LINK_OR_UNCONFIGURED}} | {{ITEM_PURPOSE_AND_TRIGGER}} | {{CONFIRMED_RELATIONSHIP_OR_UNCONFIGURED}} |
+| Zasady autorskie | {{CAMPAIGN_RULES_LINK_OR_UNCONFIGURED}} | {{RULES_PURPOSE_AND_TRIGGER}} | {{CONFIRMED_RELATIONSHIP_OR_UNCONFIGURED}} |
 | {{OTHER_RESOURCE_CATEGORY}} | {{RESOURCE_LINK}} | {{PURPOSE_AND_TRIGGER}} | {{CONFIRMED_RELATIONSHIP_OR_NOT_APPLICABLE}} |
 
-Relationships specify whether a resource supplements or replaces a source from the main or world map and which parts are affected. `Unconfigured` establishes no precedence; ask about conflicting sources when the answer matters to the task.
+Relacja określa, czy zasób uzupełnia, czy zastępuje źródło z mapy głównej lub mapy świata oraz jakiego zakresu dotyczy zmiana. „Nie skonfigurowano” nie ustala pierwszeństwa; zapytaj o sprzeczne źródła, gdy wpływają na wykonywane zadanie.
 
-## Additional worlds
+## Dodatkowe światy
 
 - {{ADDITIONAL_WORLD_REFERENCE_LINK}} — {{WHEN_THIS_WORLD_IS_RELEVANT}}
 
-## Open navigation questions
+## Otwarte kwestie nawigacji
 
 {{OPTIONAL_UNCONFIGURED_RESOURCES_OR_ACCESS_LIMITATIONS}}

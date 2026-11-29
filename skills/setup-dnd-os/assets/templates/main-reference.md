@@ -1,31 +1,31 @@
-# D&D reference map
+# Mapa materiałów D&D
 
-This file maps the D&D content collection. Resource paths are relative to this file unless explicitly absolute or remote.
+Ten plik wskazuje lokalizacje materiałów D&D. Ścieżki w wikilinkach są liczone od katalogu głównego sejfu Obsidian. Pozostałe ścieżki względne są liczone od tego pliku.
 
-## Choose a world and campaign
+## Wybór świata i kampanii
 
-Resolve the relevant world and campaign from the request or working directory. Ask when ambiguous. Follow the selected world's reference map and, for campaign work, the campaign's reference map before consulting content. Listing a world or campaign here does not select it as the default.
+Ustal świat i kampanię na podstawie prośby użytkownika lub katalogu roboczego. W razie niejednoznaczności zapytaj. Przed sięgnięciem do treści przeczytaj mapę wybranego świata, a przy pracy nad kampanią — także jej mapę. Obecność świata lub kampanii w spisie nie oznacza wyboru domyślnego.
 
-## Shared resources
+## Zasoby wspólne
 
-| Resource | Location | Purpose and when to consult |
+| Zasób | Lokalizacja | Przeznaczenie i kiedy korzystać |
 | --- | --- | --- |
-| Item database | {{ITEM_DATABASE_LINK_OR_UNCONFIGURED}} | {{ITEM_DATABASE_PURPOSE_AND_TRIGGER}} |
-| Custom rules | {{CUSTOM_RULES_LINK_OR_UNCONFIGURED}} | {{CUSTOM_RULES_PURPOSE_AND_TRIGGER}} |
+| Baza przedmiotów | {{ITEM_DATABASE_LINK_OR_UNCONFIGURED}} | {{ITEM_DATABASE_PURPOSE_AND_TRIGGER}} |
+| Zasady autorskie | {{CUSTOM_RULES_LINK_OR_UNCONFIGURED}} | {{CUSTOM_RULES_PURPOSE_AND_TRIGGER}} |
 
-These resources apply across worlds unless a selected local map explicitly states otherwise. Local maps specify whether their resources supplement or replace these sources. Ask about unresolved conflicts before relying on one interpretation.
+Te zasoby obowiązują we wszystkich światach, chyba że lokalna mapa wyraźnie stanowi inaczej. Mapy lokalne określają, czy ich zasoby uzupełniają, czy zastępują źródła wspólne. Zapytaj o nierozstrzygnięte sprzeczności, zanim oprzesz na nich treść.
 
-## Worlds and campaigns
+## Światy i kampanie
 
-Repeat the following entry for each world. Link to the reference files themselves. Use `None configured` for a world with no mapped campaigns.
+Powtórz poniższy wpis dla każdego świata. Linkuj bezpośrednio do plików map. Dla świata bez zmapowanych kampanii wpisz „Brak skonfigurowanych kampanii”.
 
 ### {{WORLD_NAME}}
 
-- World map: {{WORLD_REFERENCE_LINK}}
-- Use this world for: {{WORLD_SCOPE_OR_IDENTIFYING_DESCRIPTION}}
-- Campaigns:
+- Mapa świata: {{WORLD_REFERENCE_LINK}}
+- Zakres świata: {{WORLD_SCOPE_OR_IDENTIFYING_DESCRIPTION}}
+- Kampanie:
   - {{CAMPAIGN_REFERENCE_LINK}} — {{CAMPAIGN_SCOPE_OR_IDENTIFYING_DESCRIPTION}}
 
-## Open navigation questions
+## Otwarte kwestie nawigacji
 
 {{OPTIONAL_UNCONFIGURED_RESOURCES_OR_ACCESS_LIMITATIONS}}
