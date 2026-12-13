@@ -14,6 +14,8 @@ Use the supplied role, meeting place, and defining details. For campaign work, f
 
 Use the requested destination or the campaign's established NPC location. An NPC can be a standalone note or a heading inside an existing note. If no file destination is established, return paste-ready Markdown. For Obsidian notes, use the local `obsidian-markdown` skill when available and follow vault conventions for links and note formatting.
 
+When saving a standalone lore note in a vault that uses the D&D setup skills, apply the [shared vault rules](../setup-dnd-os/references/vault-structure.md) for its world or campaign home and history section. Keep the history outside the validated profile.
+
 ## Fill the template
 
 Use [the NPC template](assets/npc-template.md) and replace every placeholder. Use one heading for the NPC, put the template subheadings one level below it, and preserve the surrounding content when inserting a section. Write the NPC prose in Polish by default or follow the user's language choice. Keep the template's English headings, labels, attitude values, and social approach names for validation.

@@ -10,3 +10,5 @@
 ## Nawigacja po materiałach D&D
 
 Przed tworzeniem lub rozwijaniem treści przeczytaj {{MAIN_REFERENCE_LINK}}. Ustal świat i kampanię na podstawie prośby użytkownika lub katalogu roboczego; w razie niejednoznaczności zapytaj. Następnie przeczytaj ich mapy `REFERENCE.md`, aby znaleźć właściwe źródła. Stosuj zapisane w mapach zasady uzupełniania lub zastępowania zasobów wspólnych.
+
+Przy zakładaniu świata użyj skilla `setup-world`, a przy zakładaniu kampanii użyj `setup-campaign`. Przy tworzeniu lub przenoszeniu notatek o świecie i kampanii, zapisywaniu sesji lub aktualizowaniu osi czasu przeczytaj `references/vault-structure.md` ze skilla `setup-dnd-os`.

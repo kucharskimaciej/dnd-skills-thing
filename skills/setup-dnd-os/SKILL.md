@@ -7,6 +7,8 @@ description: Create or update linked reference maps for your D&D worlds, campaig
 
 Run when the user explicitly requests setup or maintenance of their D&D reference maps. Produce a navigable map of existing content: a main `REFERENCE.md`, world and campaign `REFERENCE.md` files, and a short discovery pointer in `AGENTS.md`.
 
+For scaffolding, use [setup-world](../setup-world/SKILL.md) or [setup-campaign](../setup-campaign/SKILL.md). Consult the [shared vault rules](references/vault-structure.md) for directory conventions, sources, lore, promotion, and timelines.
+
 ## Establish the scope
 
 Use locations already supplied by the user. Ask for any missing content directories and where the main map should live. Content may span multiple directories or repositories. Keep inspection within those boundaries; ask before following a resource into another location.
