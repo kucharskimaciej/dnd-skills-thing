@@ -19,6 +19,7 @@ Worlds/
     Campaigns/
       <Campaign>/
         REFERENCE.md
+        Index.base
         Timeline.md
         Quests.md
         Disclosures.md

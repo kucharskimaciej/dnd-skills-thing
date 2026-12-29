@@ -1,0 +1,110 @@
+filters:
+  and:
+    - file.ext == "md"
+    - or:
+        - file.inFolder("{{CAMPAIGN_LORE_FOLDER}}")
+        - file.inFolder("{{CAMPAIGN_JOURNAL_FOLDER}}")
+        - file.inFolder("{{WORLD_LORE_FOLDER}}")
+
+properties:
+  file.name:
+    displayName: "Notatka"
+  type:
+    displayName: "Typ"
+  parent:
+    displayName: "Nadrzędny byt"
+  file.folder:
+    displayName: "Zakres / folder"
+  file.mtime:
+    displayName: "Zmodyfikowano"
+
+views:
+  - type: table
+    name: "Lore kampanii"
+    filters:
+      and:
+        - file.inFolder("{{CAMPAIGN_LORE_FOLDER}}")
+    sort:
+      - property: type
+        direction: ASC
+      - property: file.name
+        direction: ASC
+    order:
+      - file.name
+      - type
+      - parent
+      - file.mtime
+  - type: table
+    name: "Dziennik sesji"
+    filters:
+      and:
+        - file.inFolder("{{CAMPAIGN_JOURNAL_FOLDER}}")
+    sort:
+      - property: file.name
+        direction: DESC
+    order:
+      - file.name
+      - file.mtime
+  - type: table
+    name: "Lokacje"
+    filters:
+      and:
+        - 'type == "location"'
+    sort:
+      - property: file.name
+        direction: ASC
+    order:
+      - file.name
+      - parent
+      - file.folder
+  - type: table
+    name: "Frakcje"
+    filters:
+      and:
+        - 'type == "faction"'
+    sort:
+      - property: file.name
+        direction: ASC
+    order:
+      - file.name
+      - parent
+      - file.folder
+  - type: table
+    name: "Religie"
+    filters:
+      and:
+        - 'type == "religion"'
+    sort:
+      - property: file.name
+        direction: ASC
+    order:
+      - file.name
+      - parent
+      - file.folder
+  - type: table
+    name: "BN-i"
+    filters:
+      and:
+        - 'type == "npc"'
+    sort:
+      - property: file.name
+        direction: ASC
+    order:
+      - file.name
+      - file.folder
+  - type: table
+    name: "Całe lore (świat + kampania)"
+    filters:
+      or:
+        - file.inFolder("{{CAMPAIGN_LORE_FOLDER}}")
+        - file.inFolder("{{WORLD_LORE_FOLDER}}")
+    sort:
+      - property: type
+        direction: ASC
+      - property: file.name
+        direction: ASC
+    order:
+      - file.name
+      - type
+      - parent
+      - file.folder
