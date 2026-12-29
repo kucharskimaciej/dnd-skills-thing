@@ -11,6 +11,8 @@
 | Zasób | Lokalizacja | Przeznaczenie i kiedy korzystać | Relacja do zasobów dziedziczonych |
 | --- | --- | --- | --- |
 | Baza przedmiotów | {{CAMPAIGN_ITEM_LINK_OR_UNCONFIGURED}} | {{ITEM_PURPOSE_AND_TRIGGER}} | {{CONFIRMED_RELATIONSHIP_OR_UNCONFIGURED}} |
+| Przegląd drużyny | {{PARTY_OVERVIEW_LINK}} | Postacie, wyniki pasywne, zmysły, języki i osobiste wątki; sprawdź podczas przygotowania sesji. | Zasób lokalny kampanii. |
+| Wątki i zadania | {{QUESTS_LINK}} | Aktywne zadania, wątki w tle, cele, terminy i historia rozwiązanych wątków; aktualizuj po każdej sesji. | Zasób lokalny kampanii. |
 | Zasady autorskie | {{CAMPAIGN_RULES_LINK_OR_UNCONFIGURED}} | {{RULES_PURPOSE_AND_TRIGGER}} | {{CONFIRMED_RELATIONSHIP_OR_UNCONFIGURED}} |
 | {{OTHER_RESOURCE_CATEGORY}} | {{RESOURCE_LINK}} | {{PURPOSE_AND_TRIGGER}} | {{CONFIRMED_RELATIONSHIP_OR_NOT_APPLICABLE}} |
 
